@@ -1,5 +1,5 @@
 /* MowSche service worker: app-shell + runtime cache. Never touches anything but same-origin GETs. */
-const CACHE = 'mowsche-v4';
+const CACHE = 'mowsche-v5';
 const SHELL = ['./', './index.html', './manifest.webmanifest', './icon.svg'];
 const INDEX = new URL('./index.html', self.location).href;
 
